@@ -166,7 +166,7 @@ namespace FL.Helper
             
             if (tdStr == model.LabelDPlate1)
                 tRadomStr = "1,8,3,4,9,2,7,6";
-            else if (tdStr == model.LabelDPlate2.Substring(0, 1))
+            else if (model.LabelDPlate2.Contains(tdStr))
                 tRadomStr = "2,7,6,1,8,3,4,9";
             else if (tdStr == model.LabelDPlate3)
                 tRadomStr = "3,4,9,2,7,6,1,8";
@@ -187,7 +187,7 @@ namespace FL.Helper
 
             if (model.LabelFuFirst == model.LabelDPlate1)
                 tRadomStr2 = "1,8,3,4,9,2,7,6";
-            else if (model.LabelFuFirst == model.LabelDPlate2.Substring(0, 1))
+            else if (model.LabelDPlate2.Contains(model.LabelFuFirst))
                 tRadomStr2 = "2,7,6,1,8,3,4,9";
             else if (model.LabelFuFirst == model.LabelDPlate3)
                 tRadomStr2 = "3,4,9,2,7,6,1,8";
