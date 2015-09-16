@@ -851,28 +851,28 @@ namespace FL.Helper
             switch (num)
             {
                 case 1:
-                    result = "符";
+                    result = "直符";
                     break;
                 case 2:
-                    result = "蛇";
+                    result = "呈蛇";
                     break;
                 case 3:
-                    result = "陰";
+                    result = "太陰";
                     break;
                 case 4:
-                    result = "合";
+                    result = "六合";
                     break;
                 case 5:
-                    result = "陳";
+                    result = "勾陳";
                     break;
                 case 6:
-                    result = "雀";
+                    result = "朱雀";
                     break;
                 case 7:
-                    result = "地";
+                    result = "九地";
                     break;
                 case 8:
-                    result = "天";
+                    result = "九天";
                     break;
             }
 
