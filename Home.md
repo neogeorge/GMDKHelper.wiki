@@ -2549,7 +2549,7 @@ namespace FL.Helper
                     model.LabelAskRemark = @"以生門為主，次為開門。";
                     break;
                 case "11":
-                    model.LabelAskRemark = @"以休門僅限於娛樂性競賽。";
+                    model.LabelAskRemark = @"休門僅限於娛樂性競賽。";
                     break;
                 default:
                     model.LabelAskRemark = "無";
