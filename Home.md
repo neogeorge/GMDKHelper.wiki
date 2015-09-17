@@ -19,7 +19,7 @@ namespace FL.Helper
         public static void GetTenDaysFuFirst(ref EightTextClass model)
         {
             string tdStr = string.Empty;
-            switch (model.mode)
+            switch (model.typeMode)
             {
                 case "Y":
                     tdStr = model.LabelE1 + model.LabelE2;
@@ -146,7 +146,7 @@ namespace FL.Helper
         {
             string tRadomStr = string.Empty, tRadomStr2 = string.Empty, tdStr = string.Empty;
 
-            switch (model.mode)
+            switch (model.typeMode)
             {
                 case "Y":
                     tdStr = model.LabelE1;
@@ -304,7 +304,7 @@ namespace FL.Helper
         {
             string tRadomStr = string.Empty, tRadomStr2 = string.Empty, tRadomStr3 = string.Empty, tdStr = string.Empty;
 
-            switch (model.mode)
+            switch (model.typeMode)
             {
                 case "Y":
                     tdStr = model.LabelE2;
@@ -571,7 +571,7 @@ namespace FL.Helper
         {
             string tRadomStr = string.Empty, tRadomStr2 = string.Empty, tdStr = string.Empty;
 
-            switch (model.mode)
+            switch (model.typeMode)
             {
                 case "Y":
                     tdStr = model.LabelE2;
@@ -2242,6 +2242,359 @@ namespace FL.Helper
             (model.LabelTPlate1.Contains("戊") && model.LabelTPlate8.Contains("丙") && model.LabelTPlate3.Contains("庚") && model.LabelTPlate4.Contains("辛") &&
                 model.LabelTPlate9.Contains("乙") && model.LabelTPlate2.Contains("己壬") && model.LabelTPlate7.Contains("丁") && model.LabelTPlate6.Contains("癸")))
                 model.LabelGMDKBadGodOther = str;
+        }
+
+        #endregion
+
+        #region Get Position
+
+        /// <summary>
+        /// 取得基本吉方位
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetDefaultGood(ref EightTextClass model)
+        {
+            if (model.LabelEightDoor1 == "生" || model.LabelEightDoor1 == "開" || model.LabelEightDoor1 == "休")
+            {
+                model.LabelGoodPosition += "1,";
+                model.LabelGoodPositionText += GetPositionText(1) + ",";
+            }
+            if (model.LabelEightDoor2 == "生" || model.LabelEightDoor2 == "開" || model.LabelEightDoor2 == "休")
+            {
+                model.LabelGoodPosition += "2,";
+                model.LabelGoodPositionText += GetPositionText(2) + ",";
+            }
+            if (model.LabelEightDoor3 == "生" || model.LabelEightDoor3 == "開" || model.LabelEightDoor3 == "休")
+            {
+                model.LabelGoodPosition += "3,";
+                model.LabelGoodPositionText += GetPositionText(3) + ",";
+            }
+            if (model.LabelEightDoor4 == "生" || model.LabelEightDoor4 == "開" || model.LabelEightDoor4 == "休")
+            {
+                model.LabelGoodPosition += "4,";
+                model.LabelGoodPositionText += GetPositionText(4) + ",";
+            }
+            if (model.LabelEightDoor6 == "生" || model.LabelEightDoor6 == "開" || model.LabelEightDoor6 == "休")
+            {
+                model.LabelGoodPosition += "6,";
+                model.LabelGoodPositionText += GetPositionText(6) + ",";
+            }
+            if (model.LabelEightDoor7 == "生" || model.LabelEightDoor7 == "開" || model.LabelEightDoor7 == "休")
+            {
+                model.LabelGoodPosition += "7,";
+                model.LabelGoodPositionText += GetPositionText(7) + ",";
+            }
+            if (model.LabelEightDoor8 == "生" || model.LabelEightDoor8 == "開" || model.LabelEightDoor8 == "休")
+            {
+                model.LabelGoodPosition += "8,";
+                model.LabelGoodPositionText += GetPositionText(8) + ",";
+            }
+            if (model.LabelEightDoor9 == "生" || model.LabelEightDoor9 == "開" || model.LabelEightDoor9 == "休")
+            {
+                model.LabelGoodPosition += "9,";
+                model.LabelGoodPositionText += GetPositionText(9) + ",";
+            }
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPosition))
+                model.LabelGoodPosition = model.LabelGoodPosition.Substring(0, model.LabelGoodPosition.Length - 1);
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPositionText))
+                model.LabelGoodPositionText = model.LabelGoodPositionText.Substring(0, model.LabelGoodPositionText.Length - 1);
+        }
+
+        /// <summary>
+        /// 取得考試/廣告/搬家吉方位
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetPosition2(ref EightTextClass model)
+        {
+            if (model.LabelEightDoor1 == "生" || model.LabelEightDoor1 == "開" || model.LabelEightDoor1 == "休" || model.LabelEightDoor1 == "景")
+            {
+                model.LabelGoodPosition += "1,";
+                model.LabelGoodPositionText += GetPositionText(1) + ",";
+            }
+            if (model.LabelEightDoor2 == "生" || model.LabelEightDoor2 == "開" || model.LabelEightDoor2 == "休" || model.LabelEightDoor2 == "景")
+            {
+                model.LabelGoodPosition += "2,";
+                model.LabelGoodPositionText += GetPositionText(2) + ",";
+            }
+            if (model.LabelEightDoor3 == "生" || model.LabelEightDoor3 == "開" || model.LabelEightDoor3 == "休" || model.LabelEightDoor3 == "景")
+            {
+                model.LabelGoodPosition += "3,";
+                model.LabelGoodPositionText += GetPositionText(3) + ",";
+            }
+            if (model.LabelEightDoor4 == "生" || model.LabelEightDoor4 == "開" || model.LabelEightDoor4 == "休" || model.LabelEightDoor4 == "景")
+            {
+                model.LabelGoodPosition += "4,";
+                model.LabelGoodPositionText += GetPositionText(4) + ",";
+            }
+            if (model.LabelEightDoor6 == "生" || model.LabelEightDoor6 == "開" || model.LabelEightDoor6 == "休" || model.LabelEightDoor6 == "景")
+            {
+                model.LabelGoodPosition += "6,";
+                model.LabelGoodPositionText += GetPositionText(6) + ",";
+            }
+            if (model.LabelEightDoor7 == "生" || model.LabelEightDoor7 == "開" || model.LabelEightDoor7 == "休" || model.LabelEightDoor7 == "景")
+            {
+                model.LabelGoodPosition += "7,";
+                model.LabelGoodPositionText += GetPositionText(7) + ",";
+            }
+            if (model.LabelEightDoor8 == "生" || model.LabelEightDoor8 == "開" || model.LabelEightDoor8 == "休" || model.LabelEightDoor8 == "景")
+            {
+                model.LabelGoodPosition += "8,";
+                model.LabelGoodPositionText += GetPositionText(8) + ",";
+            }
+            if (model.LabelEightDoor9 == "生" || model.LabelEightDoor9 == "開" || model.LabelEightDoor9 == "休" || model.LabelEightDoor9 == "景")
+            {
+                model.LabelGoodPosition += "9,";
+                model.LabelGoodPositionText += GetPositionText(9) + ",";
+            }
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPosition))
+                model.LabelGoodPosition = model.LabelGoodPosition.Substring(0, model.LabelGoodPosition.Length - 1);
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPositionText))
+                model.LabelGoodPositionText = model.LabelGoodPositionText.Substring(0, model.LabelGoodPositionText.Length - 1);
+        }
+
+        /// <summary>
+        /// 取得隱密吉方位
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetPosition3(ref EightTextClass model)
+        {
+            if (model.LabelEightDoor1 == "杜")
+            {
+                model.LabelGoodPosition += "1,";
+                model.LabelGoodPositionText += GetPositionText(1) + ",";
+            }
+            if (model.LabelEightDoor2 == "杜")
+            {
+                model.LabelGoodPosition += "2,";
+                model.LabelGoodPositionText += GetPositionText(2) + ",";
+            }
+            if (model.LabelEightDoor3 == "杜")
+            {
+                model.LabelGoodPosition += "3,";
+                model.LabelGoodPositionText += GetPositionText(3) + ",";
+            }
+            if (model.LabelEightDoor4 == "杜")
+            {
+                model.LabelGoodPosition += "4,";
+                model.LabelGoodPositionText += GetPositionText(4) + ",";
+            }
+            if (model.LabelEightDoor6 == "杜")
+            {
+                model.LabelGoodPosition += "6,";
+                model.LabelGoodPositionText += GetPositionText(6) + ",";
+            }
+            if (model.LabelEightDoor7 == "杜")
+            {
+                model.LabelGoodPosition += "7,";
+                model.LabelGoodPositionText += GetPositionText(7) + ",";
+            }
+            if (model.LabelEightDoor8 == "杜")
+            {
+                model.LabelGoodPosition += "8,";
+                model.LabelGoodPositionText += GetPositionText(8) + ",";
+            }
+            if (model.LabelEightDoor9 == "杜")
+            {
+                model.LabelGoodPosition += "9,";
+                model.LabelGoodPositionText += GetPositionText(9) + ",";
+            }
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPosition))
+                model.LabelGoodPosition = model.LabelGoodPosition.Substring(0, model.LabelGoodPosition.Length - 1);
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPositionText))
+                model.LabelGoodPositionText = model.LabelGoodPositionText.Substring(0, model.LabelGoodPositionText.Length - 1);
+        }
+
+        /// <summary>
+        /// 取得博戲吉方位
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetPosition4(ref EightTextClass model)
+        {
+            if (model.LabelEightDoor1 == "傷")
+            {
+                model.LabelGoodPosition += "1,";
+                model.LabelGoodPositionText += GetPositionText(1) + ",";
+            }
+            if (model.LabelEightDoor2 == "傷")
+            {
+                model.LabelGoodPosition += "2,";
+                model.LabelGoodPositionText += GetPositionText(2) + ",";
+            }
+            if (model.LabelEightDoor3 == "傷")
+            {
+                model.LabelGoodPosition += "3,";
+                model.LabelGoodPositionText += GetPositionText(3) + ",";
+            }
+            if (model.LabelEightDoor4 == "傷")
+            {
+                model.LabelGoodPosition += "4,";
+                model.LabelGoodPositionText += GetPositionText(4) + ",";
+            }
+            if (model.LabelEightDoor6 == "傷")
+            {
+                model.LabelGoodPosition += "6,";
+                model.LabelGoodPositionText += GetPositionText(6) + ",";
+            }
+            if (model.LabelEightDoor7 == "傷")
+            {
+                model.LabelGoodPosition += "7,";
+                model.LabelGoodPositionText += GetPositionText(7) + ",";
+            }
+            if (model.LabelEightDoor8 == "傷")
+            {
+                model.LabelGoodPosition += "8,";
+                model.LabelGoodPositionText += GetPositionText(8) + ",";
+            }
+            if (model.LabelEightDoor9 == "傷")
+            {
+                model.LabelGoodPosition += "9,";
+                model.LabelGoodPositionText += GetPositionText(9) + ",";
+            }
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPosition))
+                model.LabelGoodPosition = model.LabelGoodPosition.Substring(0, model.LabelGoodPosition.Length - 1);
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPositionText))
+                model.LabelGoodPositionText = model.LabelGoodPositionText.Substring(0, model.LabelGoodPositionText.Length - 1);
+        }
+
+        /// <summary>
+        /// 取得談判吉方位
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetPosition5(ref EightTextClass model)
+        {
+            if (model.LabelEightDoor1 == "生" || model.LabelEightDoor1 == "開")
+            {
+                model.LabelGoodPosition += "1,";
+                model.LabelGoodPositionText += GetPositionText(1) + ",";
+            }
+            if (model.LabelEightDoor2 == "生" || model.LabelEightDoor2 == "開")
+            {
+                model.LabelGoodPosition += "2,";
+                model.LabelGoodPositionText += GetPositionText(2) + ",";
+            }
+            if (model.LabelEightDoor3 == "生" || model.LabelEightDoor3 == "開")
+            {
+                model.LabelGoodPosition += "3,";
+                model.LabelGoodPositionText += GetPositionText(3) + ",";
+            }
+            if (model.LabelEightDoor4 == "生" || model.LabelEightDoor4 == "開")
+            {
+                model.LabelGoodPosition += "4,";
+                model.LabelGoodPositionText += GetPositionText(4) + ",";
+            }
+            if (model.LabelEightDoor6 == "生" || model.LabelEightDoor6 == "開")
+            {
+                model.LabelGoodPosition += "6,";
+                model.LabelGoodPositionText += GetPositionText(6) + ",";
+            }
+            if (model.LabelEightDoor7 == "生" || model.LabelEightDoor7 == "開")
+            {
+                model.LabelGoodPosition += "7,";
+                model.LabelGoodPositionText += GetPositionText(7) + ",";
+            }
+            if (model.LabelEightDoor8 == "生" || model.LabelEightDoor8 == "開")
+            {
+                model.LabelGoodPosition += "8,";
+                model.LabelGoodPositionText += GetPositionText(8) + ",";
+            }
+            if (model.LabelEightDoor9 == "生" || model.LabelEightDoor9 == "開")
+            {
+                model.LabelGoodPosition += "9,";
+                model.LabelGoodPositionText += GetPositionText(9) + ",";
+            }
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPosition))
+                model.LabelGoodPosition = model.LabelGoodPosition.Substring(0, model.LabelGoodPosition.Length - 1);
+
+            if (!string.IsNullOrEmpty(model.LabelGoodPositionText))
+                model.LabelGoodPositionText = model.LabelGoodPositionText.Substring(0, model.LabelGoodPositionText.Length - 1);
+        }
+
+        /// <summary>
+        /// 取得所求備註
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetAskRemark(ref EightTextClass model)
+        {
+            switch(model.ddlAsk)
+            {
+                case "2":
+                    model.LabelAskRemark = @"何時求醫須運用其門遁假如下:<br/>
+                                            1.四處尋醫而找不到病因時。<br/>
+                                            2.難醫之疾病時，需要醫師慎重診斷醫治時。<br/>
+                                            3.重大病症之醫治、治療、手術等，須以初次診斷為要。<br/>
+                                            4.母親生產是以初次到醫院作產檢為要，此時可運用奇門遁甲，以後則按醫師指示行是即可。<br/>
+                                            <br/>生門:與生命搏鬥之重症最宜。<br/>
+                                            開門:開刀、手術、醫療等。<br/>
+                                            休門:治療麻煩雜症時。";
+                    break;
+                case "3":
+                    model.LabelAskRemark = @"景門:奏書、稟文可用。";
+                    break;
+                case "4":
+                    model.LabelAskRemark = @"景門為主，次為生開休三吉門。";
+                    break;
+                case "9":
+                    model.LabelAskRemark = @"以休門為主，次為生、開、景三門。";
+                    break;
+                case "10":
+                    model.LabelAskRemark = @"以生門為主，次為開門。";
+                    break;
+                case "11":
+                    model.LabelAskRemark = @"以休門僅限於娛樂性競賽。";
+                    break;
+                default:
+                    model.LabelAskRemark = "無";
+                    break;
+            }
+        }
+        
+        /// <summary>
+        /// 取得方位
+        /// </summary>
+        /// <param name="num">宮位數</param>
+        /// <returns></returns>
+        public static string GetPositionText(int num)
+        {
+            string result = string.Empty;
+
+            switch(num)
+            {
+                case 1:
+                    result = "北方";
+                    break;
+                case 2:
+                    result = "西南方";
+                    break;
+                case 3:
+                    result = "東方";
+                    break;
+                case 4:
+                    result = "東南方";
+                    break;
+                case 6:
+                    result = "西北方";
+                    break;
+                case 7:
+                    result = "西方";
+                    break;
+                case 8:
+                    result = "東北方";
+                    break;
+                case 9:
+                    result = "南方";
+                    break;
+            }
+
+            return result;
         }
 
         #endregion
