@@ -1665,7 +1665,7 @@ namespace FL.Helper
 
         #endregion
 
-        #region Bad God
+        #region Get Bad God
 
         /// <summary>
         /// 取得青龍逃走
