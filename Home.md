@@ -1771,6 +1771,479 @@ namespace FL.Helper
                 model.LabelGMDKBadGod9 += str;
         }
 
+        /// <summary>
+        /// 取得大格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetDaGe(ref EightTextClass model)
+        {
+            string str = "大格,";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains("癸"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains("癸"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains("癸"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains("癸"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains("癸"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains("癸"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains("癸"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains("癸"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得小格(伏格)
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetXiaoGe(ref EightTextClass model)
+        {
+            string str = "小格(伏格),";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains("壬"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains("壬"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains("壬"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains("壬"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains("壬"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains("壬"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains("壬"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains("壬"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得刑格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetXingGe(ref EightTextClass model)
+        {
+            string str = "刑格,";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains("己"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains("己"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains("己"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains("己"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains("己"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains("己"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains("己"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains("己"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得歲格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetYearGe(ref EightTextClass model)
+        {
+            string str = "歲格,";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains(model.LabelE1))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains(model.LabelE1))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains(model.LabelE1))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains(model.LabelE1))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains(model.LabelE1))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains(model.LabelE1))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains(model.LabelE1))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains(model.LabelE1))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得月朔格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetMonthGe(ref EightTextClass model)
+        {
+            string str = "月朔格,";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains(model.LabelE3))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains(model.LabelE3))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains(model.LabelE3))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains(model.LabelE3))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains(model.LabelE3))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains(model.LabelE3))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains(model.LabelE3))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains(model.LabelE3))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得日格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetDayGe(ref EightTextClass model)
+        {
+            string str = "日格,";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains(model.LabelE5))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains(model.LabelE5))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains(model.LabelE5))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains(model.LabelE5))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains(model.LabelE5))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains(model.LabelE5))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains(model.LabelE5))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains(model.LabelE5))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得時格(伏吟格)
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetTimeGe(ref EightTextClass model)
+        {
+            string str = "時格(伏吟格),";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains(model.LabelE7))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains(model.LabelE7))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains(model.LabelE7))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains(model.LabelE7))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains(model.LabelE7))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains(model.LabelE7))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains(model.LabelE7))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains(model.LabelE7))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得勃
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetBo(ref EightTextClass model)
+        {
+            string str = "勃,";
+
+            if (model.LabelTPlate1.Contains("丙") && model.LabelDPlate1.Contains("庚"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("丙") && model.LabelDPlate2.Contains("庚"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("丙") && model.LabelDPlate3.Contains("庚"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("丙") && model.LabelDPlate4.Contains("庚"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("丙") && model.LabelDPlate6.Contains("庚"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("丙") && model.LabelDPlate7.Contains("庚"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("丙") && model.LabelDPlate8.Contains("庚"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("丙") && model.LabelDPlate9.Contains("庚"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetGe(ref EightTextClass model)
+        {
+            string str = "格,";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains("癸"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains("癸"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains("癸"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains("癸"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains("癸"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains("癸"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains("癸"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains("癸"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得熒入白
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetYingRuBai(ref EightTextClass model)
+        {
+            string str = "熒入白,";
+
+            if (model.LabelTPlate1.Contains("丙") && model.LabelDPlate1.Contains("庚"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("丙") && model.LabelDPlate2.Contains("庚"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("丙") && model.LabelDPlate3.Contains("庚"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("丙") && model.LabelDPlate4.Contains("庚"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("丙") && model.LabelDPlate6.Contains("庚"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("丙") && model.LabelDPlate7.Contains("庚"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("丙") && model.LabelDPlate8.Contains("庚"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("丙") && model.LabelDPlate9.Contains("庚"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得白入熒
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetBaiRuYing(ref EightTextClass model)
+        {
+            string str = "白入熒,";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains("丙"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains("丙"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains("丙"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains("丙"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains("丙"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains("丙"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains("丙"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains("丙"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得伏干格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetFuGanGe(ref EightTextClass model)
+        {
+            string str = "伏干格,";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains(model.LabelE5))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains(model.LabelE5))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains(model.LabelE5))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains(model.LabelE5))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains(model.LabelE5))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains(model.LabelE5))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains(model.LabelE5))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains(model.LabelE5))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得飛干格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetFeiGanGe(ref EightTextClass model)
+        {
+            string str = "飛干格,";
+
+            if (model.LabelTPlate1.Contains(model.LabelE5) && model.LabelDPlate1.Contains("庚"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains(model.LabelE5) && model.LabelDPlate2.Contains("庚"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains(model.LabelE5) && model.LabelDPlate3.Contains("庚"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains(model.LabelE5) && model.LabelDPlate4.Contains("庚"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains(model.LabelE5) && model.LabelDPlate6.Contains("庚"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains(model.LabelE5) && model.LabelDPlate7.Contains("庚"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains(model.LabelE5) && model.LabelDPlate8.Contains("庚"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains(model.LabelE5) && model.LabelDPlate9.Contains("庚"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得伏宮格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetFuGongGe(ref EightTextClass model)
+        {
+            string str = "伏宮格,";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains(model.LabelFuFirst))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains(model.LabelFuFirst))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains(model.LabelFuFirst))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains(model.LabelFuFirst))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains(model.LabelFuFirst))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains(model.LabelFuFirst))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains(model.LabelFuFirst))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains(model.LabelFuFirst))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得飛宮格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetFeiGongGe(ref EightTextClass model)
+        {
+            string str = "飛宮格,";
+
+            if (model.LabelTPlate1.Contains(model.LabelFuFirst) && model.LabelDPlate1.Contains("庚"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains(model.LabelFuFirst) && model.LabelDPlate2.Contains("庚"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains(model.LabelFuFirst) && model.LabelDPlate3.Contains("庚"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains(model.LabelFuFirst) && model.LabelDPlate4.Contains("庚"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains(model.LabelFuFirst) && model.LabelDPlate6.Contains("庚"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains(model.LabelFuFirst) && model.LabelDPlate7.Contains("庚"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains(model.LabelFuFirst) && model.LabelDPlate8.Contains("庚"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains(model.LabelFuFirst) && model.LabelDPlate9.Contains("庚"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得戰格(同宮格)
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetZhanGe(ref EightTextClass model)
+        {
+            string str = "戰格(同宮格),";
+
+            if (model.LabelTPlate1.Contains("庚") && model.LabelDPlate1.Contains("庚"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("庚") && model.LabelDPlate2.Contains("庚"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("庚") && model.LabelDPlate3.Contains("庚"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("庚") && model.LabelDPlate4.Contains("庚"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("庚") && model.LabelDPlate6.Contains("庚"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("庚") && model.LabelDPlate7.Contains("庚"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("庚") && model.LabelDPlate8.Contains("庚"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("庚") && model.LabelDPlate9.Contains("庚"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得八門伏吟
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetEightDoorFuYin(ref EightTextClass model)
+        {
+            string str = "八門伏吟,";
+
+            if (model.LabelEightDoor1 == "休" && model.LabelEightDoor8 == "生" && model.LabelEightDoor3 == "傷" && model.LabelEightDoor4 == "杜" ||
+                model.LabelEightDoor9 == "景" && model.LabelEightDoor2 == "死" && model.LabelEightDoor7 == "驚" && model.LabelEightDoor6 == "開")
+                model.LabelGMDKBadGodOther = str;
+        }
+
+        // <summary>
+        /// 取得九星伏吟
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetNineStarFuYin(ref EightTextClass model)
+        {
+            string str = "九星伏吟,";
+
+            if (model.LabelNineStar1 == "蓬" && model.LabelNineStar8 == "任" && model.LabelNineStar3 == "沖" && model.LabelNineStar4 == "輔" &&
+                model.LabelNineStar9 == "英" && model.LabelNineStar2 == "芮" && model.LabelNineStar7 == "柱" && model.LabelNineStar6 == "心")
+                model.LabelGMDKBadGodOther = str;
+        }
+
+        /// <summary>
+        /// 取得六儀伏吟
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetSixYiFuYin(ref EightTextClass model)
+        {
+            string str = "六儀伏吟,";
+
+            if (model.LabelDPlate1.Contains("戊") && model.LabelDPlate8.Contains("丙") && model.LabelDPlate3.Contains("庚") && model.LabelDPlate4.Contains("辛") && model.LabelDPlate5.Contains("壬") &&
+                model.LabelDPlate9.Contains("乙") && model.LabelDPlate2.Contains("己") && model.LabelDPlate7.Contains("丁") && model.LabelDPlate6.Contains("癸"))
+                model.LabelGMDKBadGodOther = str;
+            else if (model.LabelTPlate1.Contains("戊") && model.LabelTPlate8.Contains("丙") && model.LabelTPlate3.Contains("庚") && model.LabelTPlate4.Contains("辛") &&
+                model.LabelTPlate9.Contains("乙") && model.LabelTPlate2.Contains("己壬") && model.LabelTPlate7.Contains("丁") && model.LabelTPlate6.Contains("癸"))
+                model.LabelGMDKBadGodOther = str;
+        }
+
+        /// <summary>
+        /// 取得十天干伏吟
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetTenTanGaNFuYin(ref EightTextClass model)
+        {
+            string str = "十天干伏吟,";
+
+            if ((model.LabelDPlate1.Contains("戊") && model.LabelDPlate8.Contains("丙") && model.LabelDPlate3.Contains("庚") && model.LabelDPlate4.Contains("辛") && model.LabelDPlate5.Contains("壬") &&
+                model.LabelDPlate9.Contains("乙") && model.LabelDPlate2.Contains("己") && model.LabelDPlate7.Contains("丁") && model.LabelDPlate6.Contains("癸")) && 
+            (model.LabelTPlate1.Contains("戊") && model.LabelTPlate8.Contains("丙") && model.LabelTPlate3.Contains("庚") && model.LabelTPlate4.Contains("辛") &&
+                model.LabelTPlate9.Contains("乙") && model.LabelTPlate2.Contains("己壬") && model.LabelTPlate7.Contains("丁") && model.LabelTPlate6.Contains("癸")))
+                model.LabelGMDKBadGodOther = str;
+        }
+
         #endregion
     }
 }
