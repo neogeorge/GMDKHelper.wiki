@@ -328,55 +328,55 @@ namespace FL.Helper
             
             if (model.LabelFuFirst == model.LabelDPlate1)
             {
-                model.LabelZhiShih = "一休";
+                model.LabelZhiShi = "一休";
                 tRadomStr = "1,8,3,4,9,2,7,6";
                 firstRun = "1";
             }
             else if (model.LabelFuFirst == model.LabelDPlate2.Substring(0, 1))
             {
-                model.LabelZhiShih = "二死";
+                model.LabelZhiShi = "二死";
                 tRadomStr = "2,7,6,1,8,3,4,9";
                 firstRun = "2";
             }
             else if (model.LabelFuFirst == model.LabelDPlate3)
             {
-                model.LabelZhiShih = "三傷";
+                model.LabelZhiShi = "三傷";
                 tRadomStr = "3,4,9,2,7,6,1,8";
                 firstRun = "3";
             }
             else if (model.LabelFuFirst == model.LabelDPlate4)
             {
-                model.LabelZhiShih = "四杜";
+                model.LabelZhiShi = "四杜";
                 tRadomStr = "4,9,2,7,6,1,8,3";
                 firstRun = "4";
             }
             else if (model.LabelFuFirst == model.LabelDPlate5)
             {
-                model.LabelZhiShih = "五死";
+                model.LabelZhiShi = "五死";
                 tRadomStr = "2,7,6,1,8,3,4,9";
                 firstRun = "5";
             }
             else if (model.LabelFuFirst == model.LabelDPlate6)
             {
-                model.LabelZhiShih = "六開";
+                model.LabelZhiShi = "六開";
                 tRadomStr = "6,1,8,3,4,9,2,7";
                 firstRun = "6";
             }
             else if (model.LabelFuFirst == model.LabelDPlate7)
             {
-                model.LabelZhiShih = "七驚";
+                model.LabelZhiShi = "七驚";
                 tRadomStr = "7,6,1,8,3,4,9,2";
                 firstRun = "7";
             }
             else if (model.LabelFuFirst == model.LabelDPlate8)
             {
-                model.LabelZhiShih = "八生";
+                model.LabelZhiShi = "八生";
                 tRadomStr = "8,3,4,9,2,7,6,1";
                 firstRun = "8";
             }
             else if (model.LabelFuFirst == model.LabelDPlate9)
             {
-                model.LabelZhiShih = "九景";
+                model.LabelZhiShi = "九景";
                 tRadomStr = "9,2,7,6,1,8,3,4";
                 firstRun = "9";
             }
@@ -877,6 +877,898 @@ namespace FL.Helper
             }
 
             return result;
+        }
+
+        #endregion
+
+        #region Get Good God
+
+        /// <summary>
+        /// 取得三奇得使
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetSanQiDeShi(ref EightTextClass model)
+        {
+            string dayQiStr = "日奇得使,";
+            string monthQiStr = "月奇得使,";
+            string starQiStr = "星奇得使,";
+
+            if (model.LabelTPlate6.Contains("乙") || model.LabelDPlate6.Contains("乙"))
+                model.LabelGMDKGoodGod6 += dayQiStr;
+            else if (model.LabelTPlate9.Contains("乙") || model.LabelDPlate9.Contains("乙"))
+                model.LabelGMDKGoodGod9 += dayQiStr;
+
+            if (model.LabelTPlate1.Contains("丙") || model.LabelDPlate1.Contains("丙"))
+                model.LabelGMDKGoodGod1 += monthQiStr;
+            else if (model.LabelTPlate2.Contains("丙") || model.LabelDPlate2.Contains("丙"))
+                model.LabelGMDKGoodGod2 += monthQiStr;
+
+            if (model.LabelTPlate4.Contains("丁") || model.LabelDPlate4.Contains("丁"))
+                model.LabelGMDKGoodGod4 += starQiStr;
+            else if (model.LabelTPlate8.Contains("丁") || model.LabelDPlate8.Contains("丁"))
+                model.LabelGMDKGoodGod8 += starQiStr;
+        }
+
+        /// <summary>
+        /// 取得三奇升殿
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetSanQiShengDian(ref EightTextClass model)
+        {
+            string dayQiStr = "乙奇升殿,";
+            string monthQiStr = "丙奇升殿,";
+            string starQiStr = "丁奇升殿,";
+
+            if (model.LabelTPlate3.Contains("乙") || model.LabelDPlate3.Contains("乙"))
+                model.LabelGMDKGoodGod3 += dayQiStr;
+
+            if (model.LabelTPlate9.Contains("丙") || model.LabelDPlate9.Contains("丙"))
+                model.LabelGMDKGoodGod9 += monthQiStr;
+
+            if (model.LabelTPlate7.Contains("丁") || model.LabelDPlate7.Contains("丁"))
+                model.LabelGMDKGoodGod7 += starQiStr;
+        }
+
+        /// <summary>
+        /// 取得三奇旺相格
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetSanQiWangXiang(ref EightTextClass model)
+        {
+            string dayQiStr = "日奇旺相,";
+            string monthQiStr = "月奇旺相,";
+            string starQiStr = "星奇旺相,";
+
+            if (model.LabelTPlate1.Contains("乙") || model.LabelDPlate1.Contains("乙"))
+                model.LabelGMDKGoodGod1 += dayQiStr;
+            else if (model.LabelTPlate4.Contains("乙") || model.LabelDPlate4.Contains("乙"))
+                model.LabelGMDKGoodGod4 += dayQiStr;
+
+            if (model.LabelTPlate3.Contains("丙") || model.LabelDPlate3.Contains("丙"))
+                model.LabelGMDKGoodGod3 += monthQiStr;
+            else if (model.LabelTPlate4.Contains("丙") || model.LabelDPlate4.Contains("丙"))
+                model.LabelGMDKGoodGod4 += monthQiStr;
+
+            if (model.LabelTPlate4.Contains("丁") || model.LabelDPlate4.Contains("丁"))
+                model.LabelGMDKGoodGod4 += starQiStr;
+            else if (model.LabelTPlate9.Contains("丁") || model.LabelDPlate9.Contains("丁"))
+                model.LabelGMDKGoodGod9 += starQiStr;
+        }
+
+        /// <summary>
+        /// 取得天輔時(天赦時)
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetTianFuShi(ref EightTextClass model)
+        {
+            if (((model.LabelE5 == "甲" || model.LabelE5 == "己") && model.LabelE7 == "己" && model.LabelE8 == "巳") ||
+                ((model.LabelE5 == "乙" || model.LabelE5 == "庚") && model.LabelE7 == "甲" && model.LabelE8 == "申") ||
+                ((model.LabelE5 == "丙" || model.LabelE5 == "辛") && model.LabelE7 == "甲" && model.LabelE8 == "午") ||
+                ((model.LabelE5 == "丁" || model.LabelE5 == "壬") && model.LabelE7 == "甲" && model.LabelE8 == "辰") ||
+                ((model.LabelE5 == "戊" || model.LabelE5 == "癸") && model.LabelE7 == "甲" && model.LabelE8 == "寅"))
+            {
+                model.LabelGMDKGoodGodOther += "天輔時,";
+            }
+        }
+
+        /// <summary>
+        /// 取得玉女守門時
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetYuNuShouMenShi(ref EightTextClass model)
+        {
+            if ((model.LabelE7 == "庚" && model.LabelE8 == "午") || 
+                (model.LabelE7 == "己" && model.LabelE8 == "卯") || 
+                (model.LabelE7 == "戊" && model.LabelE8 == "子") || 
+                (model.LabelE7 == "丁" && model.LabelE8 == "酉") ||
+                (model.LabelE7 == "丙" && model.LabelE8 == "午") || 
+                (model.LabelE7 == "乙" && model.LabelE8 == "卯"))
+            {
+                model.LabelGMDKGoodGodOther += "玉女守門時,";
+            }
+        }
+
+        /// <summary>
+        /// 取得天遁
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetTianDun(ref EightTextClass model)
+        {
+            string str = "天遁,";
+
+            if (model.LabelEightDoor1 == "生" && model.LabelTPlate1.Contains("丙") && (model.LabelDPlate1.Contains("丁") || model.LabelDPlate1.Contains("戊")))
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "生" && model.LabelTPlate2.Contains("丙") && (model.LabelDPlate2.Contains("丁") || model.LabelDPlate2.Contains("戊")))
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "生" && model.LabelTPlate3.Contains("丙") && (model.LabelDPlate3.Contains("丁") || model.LabelDPlate3.Contains("戊")))
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "生" && model.LabelTPlate4.Contains("丙") && (model.LabelDPlate4.Contains("丁") || model.LabelDPlate4.Contains("戊")))
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "生" && model.LabelTPlate6.Contains("丙") && (model.LabelDPlate6.Contains("丁") || model.LabelDPlate6.Contains("戊")))
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "生" && model.LabelTPlate7.Contains("丙") && (model.LabelDPlate7.Contains("丁") || model.LabelDPlate7.Contains("戊")))
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "生" && model.LabelTPlate8.Contains("丙") && (model.LabelDPlate8.Contains("丁") || model.LabelDPlate8.Contains("戊")))
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "生" && model.LabelTPlate9.Contains("丙") && (model.LabelDPlate9.Contains("丁") || model.LabelDPlate9.Contains("戊")))
+                model.LabelGMDKGoodGod9 += str;
+            else if (model.LabelEightDoor1 == "開" && model.LabelTPlate1.Contains("丙") && model.LabelDPlate1.Contains("戊"))
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "開" && model.LabelTPlate2.Contains("丙") && model.LabelDPlate2.Contains("戊"))
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "開" && model.LabelTPlate3.Contains("丙") && model.LabelDPlate3.Contains("戊"))
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "開" && model.LabelTPlate4.Contains("丙") && model.LabelDPlate4.Contains("戊"))
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "開" && model.LabelTPlate6.Contains("丙") && model.LabelDPlate6.Contains("戊"))
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "開" && model.LabelTPlate7.Contains("丙") && model.LabelDPlate7.Contains("戊"))
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "開" && model.LabelTPlate8.Contains("丙") && model.LabelDPlate8.Contains("戊"))
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "開" && model.LabelTPlate9.Contains("丙") && model.LabelDPlate9.Contains("戊"))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得地遁
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetDiDun(ref EightTextClass model)
+        {
+            string str = "地遁,";
+
+            if (model.LabelEightDoor1 == "開" && model.LabelTPlate1.Contains("乙") && model.LabelDPlate1.Contains("己"))
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "開" && model.LabelTPlate2.Contains("乙") && model.LabelDPlate2.Contains("己"))
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "開" && model.LabelTPlate3.Contains("乙") && model.LabelDPlate3.Contains("己"))
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "開" && model.LabelTPlate4.Contains("乙") && model.LabelDPlate4.Contains("己"))
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "開" && model.LabelTPlate6.Contains("乙") && model.LabelDPlate6.Contains("己"))
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "開" && model.LabelTPlate7.Contains("乙") && model.LabelDPlate7.Contains("己"))
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "開" && model.LabelTPlate8.Contains("乙") && model.LabelDPlate8.Contains("己"))
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "開" && model.LabelTPlate9.Contains("乙") && model.LabelDPlate9.Contains("己"))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得人遁
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetRenDun(ref EightTextClass model)
+        {
+            string str = "人遁,";
+
+            if (model.LabelEightDoor1 == "休" && model.LabelTPlate1.Contains("丁") && model.LabelEightGod1 == "太陰")
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "休" && model.LabelTPlate2.Contains("丁") && model.LabelEightGod2 == "太陰")
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "休" && model.LabelTPlate3.Contains("丁") && model.LabelEightGod3 == "太陰")
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "休" && model.LabelTPlate4.Contains("丁") && model.LabelEightGod4 == "太陰")
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "休" && model.LabelTPlate6.Contains("丁") && model.LabelEightGod6 == "太陰")
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "休" && model.LabelTPlate7.Contains("丁") && model.LabelEightGod7 == "太陰")
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "休" && model.LabelTPlate8.Contains("丁") && model.LabelEightGod8 == "太陰")
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "休" && model.LabelTPlate9.Contains("丁") && model.LabelEightGod9 == "太陰")
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得神遁
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetShenDun(ref EightTextClass model)
+        {
+            string str = "神遁,";
+
+            if (model.LabelEightDoor1 == "生" && model.LabelTPlate1.Contains("丙") && model.LabelEightGod1 == "九天")
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "生" && model.LabelTPlate2.Contains("丙") && model.LabelEightGod2 == "九天")
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "生" && model.LabelTPlate3.Contains("丙") && model.LabelEightGod3 == "九天")
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "生" && model.LabelTPlate4.Contains("丙") && model.LabelEightGod4 == "九天")
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "生" && model.LabelTPlate6.Contains("丙") && model.LabelEightGod6 == "九天")
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "生" && model.LabelTPlate7.Contains("丙") && model.LabelEightGod7 == "九天")
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "生" && model.LabelTPlate8.Contains("丙") && model.LabelEightGod8 == "九天")
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "生" && model.LabelTPlate9.Contains("丙") && model.LabelEightGod9 == "九天")
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得鬼遁
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetGuiDun(ref EightTextClass model)
+        {
+            string str = "鬼遁,";
+
+            if (model.LabelEightDoor1 == "杜" && model.LabelTPlate1.Contains("乙") && model.LabelEightGod1 == "九地")
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "杜" && model.LabelTPlate2.Contains("乙") && model.LabelEightGod2 == "九地")
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "杜" && model.LabelTPlate3.Contains("乙") && model.LabelEightGod3 == "九地")
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "杜" && model.LabelTPlate4.Contains("乙") && model.LabelEightGod4 == "九地")
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "杜" && model.LabelTPlate6.Contains("乙") && model.LabelEightGod6 == "九地")
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "杜" && model.LabelTPlate7.Contains("乙") && model.LabelEightGod7 == "九地")
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "杜" && model.LabelTPlate8.Contains("乙") && model.LabelEightGod8 == "九地")
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "杜" && model.LabelTPlate9.Contains("乙") && model.LabelEightGod9 == "九地")
+                model.LabelGMDKGoodGod9 += str;
+            else if (model.LabelEightDoor1 == "休" && model.LabelTPlate1.Contains("丁") && model.LabelEightGod1 == "九地")
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "休" && model.LabelTPlate2.Contains("丁") && model.LabelEightGod2 == "九地")
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "休" && model.LabelTPlate3.Contains("丁") && model.LabelEightGod3 == "九地")
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "休" && model.LabelTPlate4.Contains("丁") && model.LabelEightGod4 == "九地")
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "休" && model.LabelTPlate6.Contains("丁") && model.LabelEightGod6 == "九地")
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "休" && model.LabelTPlate7.Contains("丁") && model.LabelEightGod7 == "九地")
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "休" && model.LabelTPlate8.Contains("丁") && model.LabelEightGod8 == "九地")
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "休" && model.LabelTPlate9.Contains("丁") && model.LabelEightGod9 == "九地")
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得風遁
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetFengDun(ref EightTextClass model)
+        {
+            string str = "風遁,";
+
+            if ((model.LabelEightDoor4 == "生" || model.LabelEightDoor4 == "開" || model.LabelEightDoor4 == "休") && model.LabelTPlate4.Contains("乙"))
+                model.LabelGMDKGoodGod4 += str;
+        }
+
+        /// <summary>
+        /// 取得雲遁
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetYunDun(ref EightTextClass model)
+        {
+            string str = "雲遁,";
+
+            if ((model.LabelEightDoor1 == "生" || model.LabelEightDoor1 == "開" || model.LabelEightDoor1 == "休") && model.LabelTPlate1.Contains("乙") && model.LabelDPlate1.Contains("辛"))
+                model.LabelGMDKGoodGod1 += str;
+            else if ((model.LabelEightDoor2 == "生" || model.LabelEightDoor2 == "開" || model.LabelEightDoor2 == "休") && model.LabelTPlate2.Contains("乙") && model.LabelDPlate2.Contains("辛"))
+                model.LabelGMDKGoodGod2 += str;
+            else if ((model.LabelEightDoor3 == "生" || model.LabelEightDoor3 == "開" || model.LabelEightDoor3 == "休") && model.LabelTPlate3.Contains("乙") && model.LabelDPlate3.Contains("辛"))
+                model.LabelGMDKGoodGod3 += str;
+            else if ((model.LabelEightDoor4 == "生" || model.LabelEightDoor4 == "開" || model.LabelEightDoor4 == "休") && model.LabelTPlate4.Contains("乙") && model.LabelDPlate4.Contains("辛"))
+                model.LabelGMDKGoodGod4 += str;
+            else if ((model.LabelEightDoor6 == "生" || model.LabelEightDoor6 == "開" || model.LabelEightDoor6 == "休") && model.LabelTPlate6.Contains("乙") && model.LabelDPlate6.Contains("辛"))
+                model.LabelGMDKGoodGod6 += str;
+            else if ((model.LabelEightDoor7 == "生" || model.LabelEightDoor7 == "開" || model.LabelEightDoor7 == "休") && model.LabelTPlate7.Contains("乙") && model.LabelDPlate7.Contains("辛"))
+                model.LabelGMDKGoodGod7 += str;
+            else if ((model.LabelEightDoor8 == "生" || model.LabelEightDoor8 == "開" || model.LabelEightDoor8 == "休") && model.LabelTPlate8.Contains("乙") && model.LabelDPlate8.Contains("辛"))
+                model.LabelGMDKGoodGod8 += str;
+            else if ((model.LabelEightDoor9 == "生" || model.LabelEightDoor9 == "開" || model.LabelEightDoor9 == "休") && model.LabelTPlate9.Contains("乙") && model.LabelDPlate9.Contains("辛"))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得龍遁
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetLongDun(ref EightTextClass model)
+        {
+            string str = "龍遁,";
+
+            if (model.LabelEightDoor1 == "休" && model.LabelTPlate1.Contains("乙"))
+                model.LabelGMDKGoodGod1 += str;
+        }
+
+        /// <summary>
+        /// 取得虎遁
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetHuDun(ref EightTextClass model)
+        {
+            string str = "虎遁,";
+
+            if (model.LabelEightDoor8 == "休" && model.LabelTPlate8.Contains("乙") && (model.LabelDPlate8.Contains("庚") || model.LabelDPlate8.Contains("辛")))
+                model.LabelGMDKGoodGod8 += str;
+        }
+
+        /// <summary>
+        /// 取得三詐
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetSanZha(ref EightTextClass model)
+        {
+            string str1 = "真詐,";
+            string str2 = "重詐,";
+            string str3 = "休詐,";
+
+            if ((model.LabelEightDoor1 == "生" || model.LabelEightDoor1 == "開" || model.LabelEightDoor1 == "休") && 
+                (model.LabelTPlate1.Contains("乙") || model.LabelTPlate1.Contains("丙") || model.LabelTPlate1.Contains("丁") || 
+                 model.LabelDPlate1.Contains("乙") || model.LabelDPlate1.Contains("丙") || model.LabelDPlate1.Contains("丁")))
+            {
+                if(model.LabelEightGod1 == "太陰")
+                    model.LabelGMDKGoodGod1 += str1;
+                else if(model.LabelEightGod1 == "九地")
+                    model.LabelGMDKGoodGod1 += str2;
+                else if(model.LabelEightGod1 == "六合")
+                    model.LabelGMDKGoodGod1 += str3;
+            }
+            else if ((model.LabelEightDoor2 == "生" || model.LabelEightDoor2 == "開" || model.LabelEightDoor2 == "休") &&
+                (model.LabelTPlate2.Contains("乙") || model.LabelTPlate2.Contains("丙") || model.LabelTPlate2.Contains("丁") ||
+                 model.LabelDPlate2.Contains("乙") || model.LabelDPlate2.Contains("丙") || model.LabelDPlate2.Contains("丁")))
+            {
+                if (model.LabelEightGod2 == "太陰")
+                    model.LabelGMDKGoodGod2 += str1;
+                else if (model.LabelEightGod2 == "九地")
+                    model.LabelGMDKGoodGod2 += str2;
+                else if (model.LabelEightGod2 == "六合")
+                    model.LabelGMDKGoodGod2 += str3;
+            }
+            else if ((model.LabelEightDoor3 == "生" || model.LabelEightDoor3 == "開" || model.LabelEightDoor3 == "休") &&
+                (model.LabelTPlate3.Contains("乙") || model.LabelTPlate3.Contains("丙") || model.LabelTPlate3.Contains("丁") ||
+                 model.LabelDPlate3.Contains("乙") || model.LabelDPlate3.Contains("丙") || model.LabelDPlate3.Contains("丁")))
+            {
+                if (model.LabelEightGod3 == "太陰")
+                    model.LabelGMDKGoodGod3 += str1;
+                else if (model.LabelEightGod3 == "九地")
+                    model.LabelGMDKGoodGod3 += str2;
+                else if (model.LabelEightGod3 == "六合")
+                    model.LabelGMDKGoodGod3 += str3;
+            }
+            else if ((model.LabelEightDoor4 == "生" || model.LabelEightDoor4 == "開" || model.LabelEightDoor4 == "休") &&
+                (model.LabelTPlate4.Contains("乙") || model.LabelTPlate4.Contains("丙") || model.LabelTPlate4.Contains("丁") ||
+                 model.LabelDPlate4.Contains("乙") || model.LabelDPlate4.Contains("丙") || model.LabelDPlate4.Contains("丁")))
+            {
+                if (model.LabelEightGod4 == "太陰")
+                    model.LabelGMDKGoodGod4 += str1;
+                else if (model.LabelEightGod4 == "九地")
+                    model.LabelGMDKGoodGod4 += str2;
+                else if (model.LabelEightGod4 == "六合")
+                    model.LabelGMDKGoodGod4 += str3;
+            }
+            else if ((model.LabelEightDoor6 == "生" || model.LabelEightDoor6 == "開" || model.LabelEightDoor6 == "休") &&
+                (model.LabelTPlate6.Contains("乙") || model.LabelTPlate6.Contains("丙") || model.LabelTPlate6.Contains("丁") ||
+                 model.LabelDPlate6.Contains("乙") || model.LabelDPlate6.Contains("丙") || model.LabelDPlate6.Contains("丁")))
+            {
+                if (model.LabelEightGod6 == "太陰")
+                    model.LabelGMDKGoodGod6 += str1;
+                else if (model.LabelEightGod6 == "九地")
+                    model.LabelGMDKGoodGod6 += str2;
+                else if (model.LabelEightGod6 == "六合")
+                    model.LabelGMDKGoodGod6 += str3;
+            }
+            else if ((model.LabelEightDoor7 == "生" || model.LabelEightDoor7 == "開" || model.LabelEightDoor7 == "休") &&
+                (model.LabelTPlate7.Contains("乙") || model.LabelTPlate7.Contains("丙") || model.LabelTPlate7.Contains("丁") ||
+                 model.LabelDPlate7.Contains("乙") || model.LabelDPlate7.Contains("丙") || model.LabelDPlate7.Contains("丁")))
+            {
+                if (model.LabelEightGod7 == "太陰")
+                    model.LabelGMDKGoodGod7 += str1;
+                else if (model.LabelEightGod7 == "九地")
+                    model.LabelGMDKGoodGod7 += str2;
+                else if (model.LabelEightGod7 == "六合")
+                    model.LabelGMDKGoodGod7 += str3;
+            }
+            else if ((model.LabelEightDoor8 == "生" || model.LabelEightDoor8 == "開" || model.LabelEightDoor8 == "休") &&
+                (model.LabelTPlate8.Contains("乙") || model.LabelTPlate8.Contains("丙") || model.LabelTPlate8.Contains("丁") ||
+                 model.LabelDPlate8.Contains("乙") || model.LabelDPlate8.Contains("丙") || model.LabelDPlate8.Contains("丁")))
+            {
+                if (model.LabelEightGod8 == "太陰")
+                    model.LabelGMDKGoodGod8 += str1;
+                else if (model.LabelEightGod8 == "九地")
+                    model.LabelGMDKGoodGod8 += str2;
+                else if (model.LabelEightGod8 == "六合")
+                    model.LabelGMDKGoodGod8 += str3;
+            }
+            else if ((model.LabelEightDoor9 == "生" || model.LabelEightDoor9 == "開" || model.LabelEightDoor9 == "休") &&
+                (model.LabelTPlate9.Contains("乙") || model.LabelTPlate9.Contains("丙") || model.LabelTPlate9.Contains("丁") ||
+                 model.LabelDPlate9.Contains("乙") || model.LabelDPlate9.Contains("丙") || model.LabelDPlate9.Contains("丁")))
+            {
+                if (model.LabelEightGod9 == "太陰")
+                    model.LabelGMDKGoodGod9 += str1;
+                else if (model.LabelEightGod9 == "九地")
+                    model.LabelGMDKGoodGod9 += str2;
+                else if (model.LabelEightGod9 == "六合")
+                    model.LabelGMDKGoodGod9 += str3;
+            }
+        }
+
+        /// <summary>
+        /// 取得地假
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetDiJia(ref EightTextClass model)
+        {
+            string str = "地假,";
+
+            if (model.LabelEightDoor1 == "杜" && (model.LabelTPlate1.Contains("丁") || model.LabelTPlate1.Contains("己") || model.LabelTPlate1.Contains("癸")) &&
+                (model.LabelEightGod1 == "九地" || model.LabelEightGod1 == "太陰" || model.LabelEightGod1 == "六合"))
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "杜" && (model.LabelTPlate2.Contains("丁") || model.LabelTPlate2.Contains("己") || model.LabelTPlate2.Contains("癸")) &&
+                (model.LabelEightGod2 == "九地" || model.LabelEightGod2 == "太陰" || model.LabelEightGod2 == "六合"))
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "杜" && (model.LabelTPlate3.Contains("丁") || model.LabelTPlate3.Contains("己") || model.LabelTPlate3.Contains("癸")) &&
+                (model.LabelEightGod3 == "九地" || model.LabelEightGod3 == "太陰" || model.LabelEightGod3 == "六合"))
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "杜" && (model.LabelTPlate4.Contains("丁") || model.LabelTPlate4.Contains("己") || model.LabelTPlate4.Contains("癸")) && 
+                (model.LabelEightGod4 == "九地" || model.LabelEightGod4 == "太陰" || model.LabelEightGod4 == "六合"))
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "杜" && (model.LabelTPlate6.Contains("丁") || model.LabelTPlate6.Contains("己") || model.LabelTPlate6.Contains("癸")) &&
+                (model.LabelEightGod6 == "九地" || model.LabelEightGod6 == "太陰" || model.LabelEightGod6 == "六合"))
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "杜" && (model.LabelTPlate7.Contains("丁") || model.LabelTPlate7.Contains("己") || model.LabelTPlate7.Contains("癸")) &&
+                (model.LabelEightGod7 == "九地" || model.LabelEightGod7 == "太陰" || model.LabelEightGod7 == "六合"))
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "杜" && (model.LabelTPlate8.Contains("丁") || model.LabelTPlate8.Contains("己") || model.LabelTPlate8.Contains("癸")) &&
+                (model.LabelEightGod8 == "九地" || model.LabelEightGod8 == "太陰" || model.LabelEightGod8 == "六合"))
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "杜" && (model.LabelTPlate9.Contains("丁") || model.LabelTPlate9.Contains("己") || model.LabelTPlate9.Contains("癸")) &&
+                (model.LabelEightGod9 == "九地" || model.LabelEightGod9 == "太陰" || model.LabelEightGod9 == "六合"))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得天假
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetTianJia(ref EightTextClass model)
+        {
+            string str = "天假,";
+
+            if (model.LabelEightDoor1 == "景" && (model.LabelTPlate1.Contains("乙") || model.LabelTPlate1.Contains("丙") || model.LabelTPlate1.Contains("丁")) &&
+                model.LabelEightGod1 == "九天")
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "景" && (model.LabelTPlate2.Contains("乙") || model.LabelTPlate2.Contains("丙") || model.LabelTPlate2.Contains("丁")) &&
+                model.LabelEightGod2 == "九天")
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "景" && (model.LabelTPlate3.Contains("乙") || model.LabelTPlate3.Contains("丙") || model.LabelTPlate3.Contains("丁")) &&
+                model.LabelEightGod3 == "九天")
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "景" && (model.LabelTPlate4.Contains("乙") || model.LabelTPlate4.Contains("丙") || model.LabelTPlate4.Contains("丁")) &&
+                model.LabelEightGod4 == "九天")
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "景" && (model.LabelTPlate6.Contains("乙") || model.LabelTPlate6.Contains("丙") || model.LabelTPlate6.Contains("丁")) &&
+                model.LabelEightGod6 == "九天")
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "景" && (model.LabelTPlate7.Contains("乙") || model.LabelTPlate7.Contains("丙") || model.LabelTPlate7.Contains("丁")) &&
+                model.LabelEightGod7 == "九天")
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "景" && (model.LabelTPlate8.Contains("乙") || model.LabelTPlate8.Contains("丙") || model.LabelTPlate8.Contains("丁")) &&
+                model.LabelEightGod8 == "九天")
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "景" && (model.LabelTPlate9.Contains("乙") || model.LabelTPlate9.Contains("丙") || model.LabelTPlate9.Contains("丁")) &&
+                model.LabelEightGod9 == "九天")
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得人假
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetRenJia(ref EightTextClass model)
+        {
+            string str = "人假,";
+
+            if (model.LabelEightDoor1 == "驚" && model.LabelTPlate1.Contains("壬") && model.LabelEightGod1 == "九天")
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "驚" && model.LabelTPlate2.Contains("壬") && model.LabelEightGod2 == "九天")
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "驚" && model.LabelTPlate3.Contains("壬") && model.LabelEightGod3 == "九天")
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "驚" && model.LabelTPlate4.Contains("壬") && model.LabelEightGod4 == "九天")
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "驚" && model.LabelTPlate6.Contains("壬") && model.LabelEightGod6 == "九天")
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "驚" && model.LabelTPlate7.Contains("壬") && model.LabelEightGod7 == "九天")
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "驚" && model.LabelTPlate8.Contains("壬") && model.LabelEightGod8 == "九天")
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "驚" && model.LabelTPlate9.Contains("壬") && model.LabelEightGod9 == "九天")
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得神假
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetShenJia(ref EightTextClass model)
+        {
+            string str = "神假,";
+
+            if (model.LabelEightDoor1 == "傷" && (model.LabelTPlate1.Contains("丁") || model.LabelTPlate1.Contains("己") || model.LabelTPlate1.Contains("癸")) &&
+                model.LabelEightGod1 == "九地")
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "傷" && (model.LabelTPlate2.Contains("丁") || model.LabelTPlate2.Contains("己") || model.LabelTPlate2.Contains("癸")) &&
+                model.LabelEightGod2 == "九地")
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "傷" && (model.LabelTPlate3.Contains("丁") || model.LabelTPlate3.Contains("己") || model.LabelTPlate3.Contains("癸")) &&
+                model.LabelEightGod3 == "九地")
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "傷" && (model.LabelTPlate4.Contains("丁") || model.LabelTPlate4.Contains("己") || model.LabelTPlate4.Contains("癸")) &&
+                model.LabelEightGod4 == "九地")
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "傷" && (model.LabelTPlate6.Contains("丁") || model.LabelTPlate6.Contains("己") || model.LabelTPlate6.Contains("癸")) &&
+                model.LabelEightGod6 == "九地")
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "傷" && (model.LabelTPlate7.Contains("丁") || model.LabelTPlate7.Contains("己") || model.LabelTPlate7.Contains("癸")) &&
+                model.LabelEightGod7 == "九地")
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "傷" && (model.LabelTPlate8.Contains("丁") || model.LabelTPlate8.Contains("己") || model.LabelTPlate8.Contains("癸")) &&
+                model.LabelEightGod8 == "九地")
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "傷" && (model.LabelTPlate9.Contains("丁") || model.LabelTPlate9.Contains("己") || model.LabelTPlate9.Contains("癸")) &&
+                model.LabelEightGod9 == "九地")
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得鬼假
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetGuiJia(ref EightTextClass model)
+        {
+            string str = "鬼假,";
+
+            if (model.LabelEightDoor1 == "死" && (model.LabelTPlate1.Contains("丁") || model.LabelTPlate1.Contains("己") || model.LabelTPlate1.Contains("癸")) &&
+                model.LabelEightGod1 == "九地")
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == "死" && (model.LabelTPlate2.Contains("丁") || model.LabelTPlate2.Contains("己") || model.LabelTPlate2.Contains("癸")) &&
+                model.LabelEightGod2 == "九地")
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == "死" && (model.LabelTPlate3.Contains("丁") || model.LabelTPlate3.Contains("己") || model.LabelTPlate3.Contains("癸")) &&
+                model.LabelEightGod3 == "九地")
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == "死" && (model.LabelTPlate4.Contains("丁") || model.LabelTPlate4.Contains("己") || model.LabelTPlate4.Contains("癸")) &&
+                model.LabelEightGod4 == "九地")
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == "死" && (model.LabelTPlate6.Contains("丁") || model.LabelTPlate6.Contains("己") || model.LabelTPlate6.Contains("癸")) &&
+                model.LabelEightGod6 == "九地")
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == "死" && (model.LabelTPlate7.Contains("丁") || model.LabelTPlate7.Contains("己") || model.LabelTPlate7.Contains("癸")) &&
+                model.LabelEightGod7 == "九地")
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == "死" && (model.LabelTPlate8.Contains("丁") || model.LabelTPlate8.Contains("己") || model.LabelTPlate8.Contains("癸")) &&
+                model.LabelEightGod8 == "九地")
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == "死" && (model.LabelTPlate9.Contains("丁") || model.LabelTPlate9.Contains("己") || model.LabelTPlate9.Contains("癸")) &&
+                model.LabelEightGod9 == "九地")
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得飛鳥跌穴
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetFeiNiaoDieXue(ref EightTextClass model)
+        {
+            string str = "飛鳥跌穴,";
+
+            if (model.LabelTPlate1.Contains("丙") && (model.LabelDPlate1.Contains(model.LabelFuFirst) || model.LabelDPlate1.Contains("戊")))
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelTPlate2.Contains("丙") && (model.LabelDPlate2.Contains(model.LabelFuFirst) || model.LabelDPlate2.Contains("戊")))
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelTPlate3.Contains("丙") && (model.LabelDPlate3.Contains(model.LabelFuFirst) || model.LabelDPlate3.Contains("戊")))
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelTPlate4.Contains("丙") && (model.LabelDPlate4.Contains(model.LabelFuFirst) || model.LabelDPlate4.Contains("戊")))
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelTPlate6.Contains("丙") && (model.LabelDPlate6.Contains(model.LabelFuFirst) || model.LabelDPlate6.Contains("戊")))
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelTPlate7.Contains("丙") && (model.LabelDPlate7.Contains(model.LabelFuFirst) || model.LabelDPlate7.Contains("戊")))
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelTPlate8.Contains("丙") && (model.LabelDPlate8.Contains(model.LabelFuFirst) || model.LabelDPlate8.Contains("戊")))
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelTPlate9.Contains("丙") && (model.LabelDPlate9.Contains(model.LabelFuFirst) || model.LabelDPlate9.Contains("戊")))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 青龍返首
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetQingLongFanShou(ref EightTextClass model)
+        {
+            string str = "青龍返首,";
+
+            if ((model.LabelTPlate1.Contains(model.LabelFuFirst) || model.LabelTPlate1.Contains("戊")) && model.LabelDPlate1.Contains("丙"))
+                model.LabelGMDKGoodGod1 += str;
+            else if ((model.LabelTPlate2.Contains(model.LabelFuFirst) || model.LabelTPlate2.Contains("戊")) && model.LabelDPlate2.Contains("丙"))
+                model.LabelGMDKGoodGod2 += str;
+            else if ((model.LabelTPlate3.Contains(model.LabelFuFirst) || model.LabelTPlate3.Contains("戊")) && model.LabelDPlate3.Contains("丙"))
+                model.LabelGMDKGoodGod3 += str;
+            else if ((model.LabelTPlate4.Contains(model.LabelFuFirst) || model.LabelTPlate4.Contains("戊")) && model.LabelDPlate4.Contains("丙"))
+                model.LabelGMDKGoodGod4 += str;
+            else if ((model.LabelTPlate6.Contains(model.LabelFuFirst) || model.LabelTPlate6.Contains("戊")) && model.LabelDPlate6.Contains("丙"))
+                model.LabelGMDKGoodGod6 += str;
+            else if ((model.LabelTPlate7.Contains(model.LabelFuFirst) || model.LabelTPlate7.Contains("戊")) && model.LabelDPlate7.Contains("丙"))
+                model.LabelGMDKGoodGod7 += str;
+            else if ((model.LabelTPlate8.Contains(model.LabelFuFirst) || model.LabelTPlate8.Contains("戊")) && model.LabelDPlate8.Contains("丙"))
+                model.LabelGMDKGoodGod8 += str;
+            else if ((model.LabelDPlate9.Contains(model.LabelFuFirst) || model.LabelTPlate9.Contains("戊")) && model.LabelDPlate9.Contains("丙"))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得玉女守門方
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetYuNuShouMenFang(ref EightTextClass model)
+        {
+            string str = "玉女守門方,";
+            string zhiShiStr = !string.IsNullOrEmpty(model.LabelZhiShi) ? model.LabelZhiShi.Substring(1, 1) : string.Empty;
+
+            if (model.LabelEightDoor1 == zhiShiStr && model.LabelTPlate1.Contains("丁") && model.LabelDPlate1.Contains("丁"))
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelEightDoor2 == zhiShiStr && model.LabelTPlate2.Contains("丁") && model.LabelDPlate2.Contains("丁"))
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelEightDoor3 == zhiShiStr && model.LabelTPlate3.Contains("丁") && model.LabelDPlate3.Contains("丁"))
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelEightDoor4 == zhiShiStr && model.LabelTPlate4.Contains("丁") && model.LabelDPlate4.Contains("丁"))
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelEightDoor6 == zhiShiStr && model.LabelTPlate6.Contains("丁") && model.LabelDPlate6.Contains("丁"))
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelEightDoor7 == zhiShiStr && model.LabelTPlate7.Contains("丁") && model.LabelDPlate7.Contains("丁"))
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelEightDoor8 == zhiShiStr && model.LabelTPlate8.Contains("丁") && model.LabelDPlate8.Contains("丁"))
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelEightDoor9 == zhiShiStr && model.LabelTPlate9.Contains("丁") && model.LabelDPlate9.Contains("丁"))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得權怡
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetQuanYi(ref EightTextClass model)
+        {
+            string str = "權怡,";
+
+            if ((model.LabelTPlate1.Contains("乙") || model.LabelTPlate1.Contains("丙") || model.LabelTPlate1.Contains("丁")) &&
+                model.LabelDPlate1.Contains(model.LabelFuFirst))
+                model.LabelGMDKGoodGod1 += str;
+            else if ((model.LabelTPlate2.Contains("乙") || model.LabelTPlate2.Contains("丙") || model.LabelTPlate2.Contains("丁")) &&
+                model.LabelDPlate2.Contains(model.LabelFuFirst))
+                model.LabelGMDKGoodGod2 += str;
+            else if ((model.LabelTPlate3.Contains("乙") || model.LabelTPlate3.Contains("丙") || model.LabelTPlate3.Contains("丁")) &&
+                model.LabelDPlate3.Contains(model.LabelFuFirst))
+                model.LabelGMDKGoodGod3 += str;
+            else if ((model.LabelTPlate4.Contains("乙") || model.LabelTPlate4.Contains("丙") || model.LabelTPlate4.Contains("丁")) &&
+                model.LabelDPlate4.Contains(model.LabelFuFirst))
+                model.LabelGMDKGoodGod4 += str;
+            else if ((model.LabelTPlate6.Contains("乙") || model.LabelTPlate6.Contains("丙") || model.LabelTPlate6.Contains("丁")) &&
+                model.LabelDPlate6.Contains(model.LabelFuFirst))
+                model.LabelGMDKGoodGod6 += str;
+            else if ((model.LabelTPlate7.Contains("乙") || model.LabelTPlate7.Contains("丙") || model.LabelTPlate7.Contains("丁")) &&
+                model.LabelDPlate7.Contains(model.LabelFuFirst))
+                model.LabelGMDKGoodGod7 += str;
+            else if ((model.LabelTPlate8.Contains("乙") || model.LabelTPlate8.Contains("丙") || model.LabelTPlate8.Contains("丁")) &&
+                model.LabelDPlate8.Contains(model.LabelFuFirst))
+                model.LabelGMDKGoodGod8 += str;
+            else if ((model.LabelTPlate9.Contains("乙") || model.LabelTPlate9.Contains("丙") || model.LabelTPlate9.Contains("丁")) &&
+                model.LabelDPlate9.Contains(model.LabelFuFirst))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得相佐
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetXiangZuo(ref EightTextClass model)
+        {
+            string str = "相佐,";
+
+            if (model.LabelTPlate1.Contains(model.LabelFuFirst) && (model.LabelDPlate1.Contains("乙") || model.LabelDPlate1.Contains("丙") || model.LabelDPlate1.Contains("丁")) &&
+                model.LabelZhiFu.Contains(model.LabelEightDoor1))
+                model.LabelGMDKGoodGod1 += str;
+            else if (model.LabelTPlate2.Contains(model.LabelFuFirst) && (model.LabelDPlate2.Contains("乙") || model.LabelDPlate2.Contains("丙") || model.LabelDPlate2.Contains("丁")) &&
+                model.LabelZhiFu.Contains(model.LabelEightDoor2))
+                model.LabelGMDKGoodGod2 += str;
+            else if (model.LabelTPlate3.Contains(model.LabelFuFirst) && (model.LabelDPlate3.Contains("乙") || model.LabelDPlate3.Contains("丙") || model.LabelDPlate3.Contains("丁")) &&
+                model.LabelZhiFu.Contains(model.LabelEightDoor3))
+                model.LabelGMDKGoodGod3 += str;
+            else if (model.LabelTPlate4.Contains(model.LabelFuFirst) && (model.LabelDPlate4.Contains("乙") || model.LabelDPlate4.Contains("丙") || model.LabelDPlate4.Contains("丁")) &&
+                model.LabelZhiFu.Contains(model.LabelEightDoor4))
+                model.LabelGMDKGoodGod4 += str;
+            else if (model.LabelTPlate6.Contains(model.LabelFuFirst) && (model.LabelDPlate6.Contains("乙") || model.LabelDPlate6.Contains("丙") || model.LabelDPlate6.Contains("丁")) &&
+                model.LabelZhiFu.Contains(model.LabelEightDoor6))
+                model.LabelGMDKGoodGod6 += str;
+            else if (model.LabelTPlate7.Contains(model.LabelFuFirst) && (model.LabelDPlate7.Contains("乙") || model.LabelDPlate7.Contains("丙") || model.LabelDPlate7.Contains("丁")) &&
+                model.LabelZhiFu.Contains(model.LabelEightDoor7))
+                model.LabelGMDKGoodGod7 += str;
+            else if (model.LabelTPlate8.Contains(model.LabelFuFirst) && (model.LabelDPlate8.Contains("乙") || model.LabelDPlate8.Contains("丙") || model.LabelDPlate8.Contains("丁")) &&
+                model.LabelZhiFu.Contains(model.LabelEightDoor8))
+                model.LabelGMDKGoodGod8 += str;
+            else if (model.LabelTPlate9.Contains(model.LabelFuFirst) && (model.LabelDPlate9.Contains("乙") || model.LabelDPlate9.Contains("丙") || model.LabelDPlate9.Contains("丁")) &&
+                model.LabelZhiFu.Contains(model.LabelEightDoor9))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得地私門
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetDiSiMen(ref EightTextClass model)
+        {
+            string str = "地私門,";
+
+            if ((model.LabelEightDoor1 == "生" || model.LabelEightDoor1 == "開" || model.LabelEightDoor1 == "休") &&
+                (model.LabelTPlate1.Contains("乙") || model.LabelTPlate1.Contains("丙") || model.LabelTPlate1.Contains("丁") ||
+                 model.LabelDPlate1.Contains("乙") || model.LabelDPlate1.Contains("丙") || model.LabelDPlate1.Contains("丁")))
+                model.LabelGMDKGoodGod1 += str;
+            else if ((model.LabelEightDoor2 == "生" || model.LabelEightDoor2 == "開" || model.LabelEightDoor2 == "休") &&
+                (model.LabelTPlate2.Contains("乙") || model.LabelTPlate2.Contains("丙") || model.LabelTPlate2.Contains("丁") ||
+                 model.LabelDPlate2.Contains("乙") || model.LabelDPlate2.Contains("丙") || model.LabelDPlate2.Contains("丁")))
+                model.LabelGMDKGoodGod2 += str;
+            else if ((model.LabelEightDoor3 == "生" || model.LabelEightDoor3 == "開" || model.LabelEightDoor3 == "休") &&
+                (model.LabelTPlate3.Contains("乙") || model.LabelTPlate3.Contains("丙") || model.LabelTPlate3.Contains("丁") ||
+                 model.LabelDPlate3.Contains("乙") || model.LabelDPlate3.Contains("丙") || model.LabelDPlate3.Contains("丁")))
+                model.LabelGMDKGoodGod3 += str;
+            else if ((model.LabelEightDoor4 == "生" || model.LabelEightDoor4 == "開" || model.LabelEightDoor4 == "休") &&
+                (model.LabelTPlate4.Contains("乙") || model.LabelTPlate4.Contains("丙") || model.LabelTPlate4.Contains("丁") ||
+                 model.LabelDPlate4.Contains("乙") || model.LabelDPlate4.Contains("丙") || model.LabelDPlate4.Contains("丁")))
+                model.LabelGMDKGoodGod4 += str;
+            else if ((model.LabelEightDoor6 == "生" || model.LabelEightDoor6 == "開" || model.LabelEightDoor6 == "休") &&
+                (model.LabelTPlate6.Contains("乙") || model.LabelTPlate6.Contains("丙") || model.LabelTPlate6.Contains("丁") ||
+                 model.LabelDPlate6.Contains("乙") || model.LabelDPlate6.Contains("丙") || model.LabelDPlate6.Contains("丁")))
+                model.LabelGMDKGoodGod6 += str;
+            else if ((model.LabelEightDoor7 == "生" || model.LabelEightDoor7 == "開" || model.LabelEightDoor7 == "休") &&
+                (model.LabelTPlate7.Contains("乙") || model.LabelTPlate7.Contains("丙") || model.LabelTPlate7.Contains("丁") ||
+                 model.LabelDPlate7.Contains("乙") || model.LabelDPlate7.Contains("丙") || model.LabelDPlate7.Contains("丁")))
+                model.LabelGMDKGoodGod7 += str;
+            else if ((model.LabelEightDoor8 == "生" || model.LabelEightDoor8 == "開" || model.LabelEightDoor8 == "休") &&
+                (model.LabelTPlate8.Contains("乙") || model.LabelTPlate8.Contains("丙") || model.LabelTPlate8.Contains("丁") ||
+                 model.LabelDPlate8.Contains("乙") || model.LabelDPlate8.Contains("丙") || model.LabelDPlate8.Contains("丁")))
+                model.LabelGMDKGoodGod8 += str;
+            else if ((model.LabelEightDoor9 == "生" || model.LabelEightDoor9 == "開" || model.LabelEightDoor9 == "休") &&
+                (model.LabelTPlate9.Contains("乙") || model.LabelTPlate9.Contains("丙") || model.LabelTPlate9.Contains("丁") ||
+                 model.LabelDPlate9.Contains("乙") || model.LabelDPlate9.Contains("丙") || model.LabelDPlate9.Contains("丁")))
+                model.LabelGMDKGoodGod9 += str;
+        }
+
+        #endregion
+
+        #region Bad God
+
+        /// <summary>
+        /// 取得青龍逃走
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetQingLongTaoZou(ref EightTextClass model)
+        {
+            string str = "青龍逃走,";
+
+            if (model.LabelTPlate1.Contains("乙") && model.LabelDPlate1.Contains("辛"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("乙") && model.LabelDPlate2.Contains("辛"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("乙") && model.LabelDPlate3.Contains("辛"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("乙") && model.LabelDPlate4.Contains("辛"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("乙") && model.LabelDPlate6.Contains("辛"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("乙") && model.LabelDPlate7.Contains("辛"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("乙") && model.LabelDPlate8.Contains("辛"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("乙") && model.LabelDPlate9.Contains("辛"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得白虎猖狂
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetBaiHuChangKuang(ref EightTextClass model)
+        {
+            string str = "白虎猖狂,";
+
+            if (model.LabelTPlate1.Contains("辛") && model.LabelDPlate1.Contains("乙"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("辛") && model.LabelDPlate2.Contains("乙"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("辛") && model.LabelDPlate3.Contains("乙"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("辛") && model.LabelDPlate4.Contains("乙"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("辛") && model.LabelDPlate6.Contains("乙"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("辛") && model.LabelDPlate7.Contains("乙"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("辛") && model.LabelDPlate8.Contains("乙"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("辛") && model.LabelDPlate9.Contains("乙"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得朱雀入江
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetZhuQueRuJiang(ref EightTextClass model)
+        {
+            string str = "朱雀入江,";
+
+            if (model.LabelTPlate1.Contains("丁") && model.LabelDPlate1.Contains("癸"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("丁") && model.LabelDPlate2.Contains("癸"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("丁") && model.LabelDPlate3.Contains("癸"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("丁") && model.LabelDPlate4.Contains("癸"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("丁") && model.LabelDPlate6.Contains("癸"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("丁") && model.LabelDPlate7.Contains("癸"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("丁") && model.LabelDPlate8.Contains("癸"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("丁") && model.LabelDPlate9.Contains("癸"))
+                model.LabelGMDKBadGod9 += str;
+        }
+
+        /// <summary>
+        /// 取得騰蛇妖嬌
+        /// </summary>
+        /// <param name="model"></param>
+        public static void GetTengSheYaoJiao(ref EightTextClass model)
+        {
+            string str = "騰蛇妖嬌,";
+
+            if (model.LabelTPlate1.Contains("癸") && model.LabelDPlate1.Contains("丁"))
+                model.LabelGMDKBadGod1 += str;
+            else if (model.LabelTPlate2.Contains("癸") && model.LabelDPlate2.Contains("丁"))
+                model.LabelGMDKBadGod2 += str;
+            else if (model.LabelTPlate3.Contains("癸") && model.LabelDPlate3.Contains("丁"))
+                model.LabelGMDKBadGod3 += str;
+            else if (model.LabelTPlate4.Contains("癸") && model.LabelDPlate4.Contains("丁"))
+                model.LabelGMDKBadGod4 += str;
+            else if (model.LabelTPlate6.Contains("癸") && model.LabelDPlate6.Contains("丁"))
+                model.LabelGMDKBadGod6 += str;
+            else if (model.LabelTPlate7.Contains("癸") && model.LabelDPlate7.Contains("丁"))
+                model.LabelGMDKBadGod7 += str;
+            else if (model.LabelTPlate8.Contains("癸") && model.LabelDPlate8.Contains("丁"))
+                model.LabelGMDKBadGod8 += str;
+            else if (model.LabelTPlate9.Contains("癸") && model.LabelDPlate9.Contains("丁"))
+                model.LabelGMDKBadGod9 += str;
         }
 
         #endregion
