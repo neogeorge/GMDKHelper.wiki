@@ -2527,7 +2527,7 @@ namespace FL.Helper
             switch(model.ddlAsk)
             {
                 case "2":
-                    model.LabelAskRemark = @"何時求醫須運用其門遁假如下:<br/>
+                    model.LabelAskRemark = @"何時求醫須運用奇門遁甲如下:<br/>
                                             1.四處尋醫而找不到病因時。<br/>
                                             2.難醫之疾病時，需要醫師慎重診斷醫治時。<br/>
                                             3.重大病症之醫治、治療、手術等，須以初次診斷為要。<br/>
